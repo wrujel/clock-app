@@ -33,7 +33,7 @@
 </div>
 
 <div align='center'>
-  Circadia — a living clock built with Next.js 13 and TypeScript. A procedural sky interpolates a 24-hour colour gradient through night, dawn, day and dusk with stars fading in after dark, split-flap digits spring-flip on every change, and a time-of-day greeting reveals letter by letter. An expandable panel adds timezone, day of year, day of week and week number with counters that animate up, alongside IP-based city detection and a refreshable quote.
+  Circadia — a living clock built with Next.js 16 and TypeScript. A procedural sky interpolates a 24-hour colour gradient through night, dawn, day and dusk with stars fading in after dark, split-flap digits spring-flip on every change, and a time-of-day greeting reveals letter by letter. An expandable panel adds timezone, day of year, day of week and week number with counters that animate up, alongside IP-based city detection and a refreshable quote.
 
 [Demo][demo-link] · [Report issue](/issues) · [Suggest something](/issues)
 
@@ -69,14 +69,14 @@
 - [x] `prefers-reduced-motion` respected across the flip clock and stats panel
 - [x] Boot loader, film-grain overlay and self-hosted Google Fonts via `next/font`
 - [x] Toast notifications for loading states and errors
-- [x] Next.js 13 App Router with API routes
+- [x] Next.js 16 App Router with API routes
 - [x] Responsive design for desktop, tablet, and mobile
 - [x] Deployed on Vercel
 
 ## Tech Stack
 
-- [Next.js 13](https://nextjs.org/)
-- [React 18](https://react.dev/)
+- [Next.js 16](https://nextjs.org/)
+- [React 19](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Framer Motion](https://motion.dev/)
 - [React Hot Toast](https://react-hot-toast.com/)
@@ -87,21 +87,21 @@
 
 ### Prerequisites
 
-- Node.js 18+
-- npm, yarn, pnpm, or bun
+- Node.js 22.13+ (required by pnpm 11; CI runs on 24)
+- pnpm 11
 
 ### Installation
 
 ```bash
 git clone https://github.com/wrujel/clock-app.git
 cd clock-app
-npm install
+pnpm install
 ```
 
 ### Running locally
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
@@ -109,16 +109,16 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ### Build
 
 ```bash
-npm run build
+pnpm build
 ```
 
-| Command         | Action                                      |
-| :-------------- | :------------------------------------------ |
-| `npm install`   | Installs dependencies                       |
-| `npm run dev`   | Starts local dev server at `localhost:3000` |
-| `npm run build` | Builds the production app                   |
-| `npm start`     | Serves the production build                 |
-| `npm run lint`  | Lints the project with ESLint               |
+| Command        | Action                                      |
+| :------------- | :------------------------------------------ |
+| `pnpm install` | Installs dependencies                       |
+| `pnpm dev`     | Starts local dev server at `localhost:3000` |
+| `pnpm build`   | Builds the production app                   |
+| `pnpm start`   | Serves the production build                 |
+| `pnpm lint`    | Lints the project with ESLint               |
 
 ## Environment Variables
 
